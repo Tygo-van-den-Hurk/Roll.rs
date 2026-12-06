@@ -1,6 +1,7 @@
 [package]
 name = "roll"
 version = "0.1.0"
+description = "a cli to roll dice."
 edition = "2024"
 
 [dependencies]

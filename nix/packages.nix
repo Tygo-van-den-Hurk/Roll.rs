@@ -24,7 +24,7 @@ in
         inherit (pkgs) typst;
         inherit (pkgs) git;
         inherit (pkgs) act;
-        
+
         default = pkgs.rustPlatform.buildRustPackage (finalAttrs: {
           inherit (cargoToml.package) name;
           inherit (cargoToml.package) version;
